@@ -20,3 +20,5 @@ Desde el Visual Studio 2019 Community se pueden instalar haciendo uso de NuGet
 
 * Toda esta parte se desarrolló con [Visual Studio Community](https://visualstudio.microsoft.com/es/vs/)
 
+### **Importante**
+Una vez se abra el proyecto con Visual Studio 2019 Community  deben restaurar todos los paquetes dando click derecho sobre el proyecto y clic en restaurar paquetes NuGet
