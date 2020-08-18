@@ -21,6 +21,9 @@ Desde el Visual Studio 2019 Community se pueden instalar haciendo uso de NuGet
 * Toda esta parte se desarrolló con [Visual Studio Community](https://visualstudio.microsoft.com/es/vs/)
 
 * ### **Base de datos:**
+**### NOTA IMPORTANTE:**
+En el inicio la creación de la base de datos la realicé con MySQL, pero dado al caso del servicio y la publicación en Azure decidí irme por SQL Server
+
 * * Sql Server Express 2019 with advanced services [Descargar](https://go.microsoft.com/fwlink/?linkid=866658)
 
 Actualmente el backend está configurado en Azure, por este motivo no es necesario montar localmente la base de datos, en caso contrario de que la BD en Azure no funcione se deben ejecutar los siguientes comandos:
